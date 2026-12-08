@@ -43,7 +43,7 @@
       "priceRange": "$2,100 USD/mes",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Blvd. Manuel M. de León 1301, New City Residencial",
+        "streetAddress": "Blvd. Gral. M. Márquez de León 1301, New City Residencial",
         "addressLocality": "Tijuana",
         "addressRegion": "Baja California",
         "postalCode": "22010",
@@ -96,20 +96,25 @@
           { "@type": "LocationFeatureSpecification", "name": "2 estacionamientos", "value": true },
           { "@type": "LocationFeatureSpecification", "name": "Cocina de granito", "value": true },
           { "@type": "LocationFeatureSpecification", "name": "Balcón", "value": true },
-          { "@type": "LocationFeatureSpecification", "name": "Alberca al aire libre y techada", "value": true },
-          { "@type": "LocationFeatureSpecification", "name": "Jacuzzi", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Alberca y jacuzzi techados y al aire libre", "value": true },
           { "@type": "LocationFeatureSpecification", "name": "Gimnasio", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Spa", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Cine", "value": true },
           { "@type": "LocationFeatureSpecification", "name": "Seguridad privada 24 h con acceso controlado", "value": true },
           { "@type": "LocationFeatureSpecification", "name": "3 elevadores", "value": true },
-          { "@type": "LocationFeatureSpecification", "name": "Canchas de tenis, básquetbol y fútbol", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Canchas de tenis, básquetbol y fútbol soccer", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Salón de eventos y salones sociales", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Áreas verdes", "value": true },
           { "@type": "LocationFeatureSpecification", "name": "Área de mascotas", "value": true },
-          { "@type": "LocationFeatureSpecification", "name": "Mini súper", "value": true },
-          { "@type": "LocationFeatureSpecification", "name": "Salón de eventos", "value": true },
-          { "@type": "LocationFeatureSpecification", "name": "Lavandería / limpiaduría", "value": true }
+          { "@type": "LocationFeatureSpecification", "name": "Barbería", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Minisúper", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Tintorería", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Comida a domicilio", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Mantenimiento incluido", "value": true }
         ],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Blvd. Manuel M. de León 1301",
+          "streetAddress": "Blvd. Gral. M. Márquez de León 1301",
           "addressLocality": "Tijuana",
           "addressRegion": "Baja California",
           "postalCode": "22010",
@@ -127,8 +132,10 @@
           "acceptedAnswer": { "@type": "Answer", "text": "Contrato de 12 meses, depósito de $2,100 USD, comprobante de ingresos, aval y estudio de documentos de $5,000 MXN que realiza la administración de New City (unos 5 días)." } },
         { "@type": "Question", "name": "¿Se aceptan mascotas?",
           "acceptedAnswer": { "@type": "Answer", "text": "Sí. Se aceptan perros pequeños y medianos, y gatos." } },
+        { "@type": "Question", "name": "¿La renta incluye mantenimiento?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí, el mantenimiento está incluido en los $2,100 USD al mes, con 2 cajones de estacionamiento." } },
         { "@type": "Question", "name": "¿Dónde está?",
-          "acceptedAnswer": { "@type": "Answer", "text": "En New City Residencial, Blvd. Manuel M. de León 1301, Zona Río, Tijuana, a minutos de la garita de San Ysidro." } },
+          "acceptedAnswer": { "@type": "Answer", "text": "En New City Residencial, Blvd. Gral. M. Márquez de León 1301, Zona Río, Tijuana, a minutos de la garita de San Ysidro." } },
         { "@type": "Question", "name": "¿Hay intermediarios?",
           "acceptedAnswer": { "@type": "Answer", "text": "No. El trato es directo con el dueño. WhatsApp +52 663 429 9525." } }
       ]
@@ -223,8 +230,8 @@ footer{padding:40px 0;color:var(--muted);font-size:14px}
     <h2>El condominio y sus amenidades</h2>
     <div class="grid">
       <div class="card"><h3>El departamento</h3><ul><li>140 m²</li><li>2 recámaras y 2 baños</li><li>Cocina de granito</li><li>Balcón</li><li>2 estacionamientos</li></ul></div>
-      <div class="card"><h3>New City Residencial</h3><ul><li>Alberca al aire libre y techada</li><li>Jacuzzi y gimnasio</li><li>Seguridad privada 24 h con acceso controlado</li><li>3 elevadores</li></ul></div>
-      <div class="card"><h3>Más amenidades</h3><ul><li>Canchas de tenis, básquetbol y fútbol</li><li>Área de mascotas</li><li>Mini súper y lavandería</li><li>Salón de eventos</li></ul></div>
+      <div class="card"><h3>New City Residencial</h3><ul><li>Alberca y jacuzzi techados y al aire libre</li><li>Gimnasio y spa</li><li>Cine</li><li>Seguridad privada 24 h con acceso controlado</li><li>3 elevadores</li></ul></div>
+      <div class="card"><h3>Más amenidades</h3><ul><li>Canchas de tenis, básquetbol y fútbol soccer</li><li>Salón de eventos y salones sociales</li><li>Áreas verdes</li><li>Área de mascotas</li><li>Barbería, minisúper, tintorería y comida a domicilio</li></ul></div>
     </div>
   </div>
 </section>
@@ -241,6 +248,7 @@ footer{padding:40px 0;color:var(--muted);font-size:14px}
       <tr><td>Documentos</td><td>Comprobante de ingresos y aval</td></tr>
       <tr><td>Estudio de documentos</td><td>$5,000 MXN, lo realiza la administración de New City (unos 5 días)</td></tr>
       <tr><td>Mascotas</td><td>Se aceptan perros pequeños y medianos, y gatos</td></tr>
+      <tr><td>Mantenimiento</td><td>Incluido en la renta</td></tr>
     </table>
   </div>
 </section>
@@ -248,8 +256,8 @@ footer{padding:40px 0;color:var(--muted);font-size:14px}
 <section>
   <div class="wrap">
     <h2>Ubicación</h2>
-    <p>New City Residencial, Blvd. Manuel M. de León 1301, Zona Urbana Río, 22010 Tijuana, Baja California. A minutos de la garita de San Ysidro.</p>
-    <p><a href="https://www.google.com/maps/search/?api=1&query=New+City+Residencial+Blvd+Manuel+M+de+Leon+1301+Tijuana">Ver en Google Maps</a></p>
+    <p>New City Residencial, Blvd. Gral. M. Márquez de León 1301, Zona Urbana Río, 22010 Tijuana, Baja California. A minutos de la garita de San Ysidro.</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=New+City+Residencial+Blvd+Gral+M+Marquez+de+Leon+1301+Tijuana">Ver en Google Maps</a></p>
   </div>
 </section>
 
@@ -259,7 +267,8 @@ footer{padding:40px 0;color:var(--muted);font-size:14px}
     <details open><summary>¿Cuánto cuesta la renta?</summary><p>$2,100 USD al mes con contrato de 12 meses. El primer mes es gratis con contrato de 12 meses (aplican requisitos).</p></details>
     <details><summary>¿Qué requisitos piden?</summary><p>Contrato de 12 meses, depósito de $2,100 USD, comprobante de ingresos, aval y estudio de documentos de $5,000 MXN que realiza la administración de New City (unos 5 días).</p></details>
     <details><summary>¿Se aceptan mascotas?</summary><p>Sí. Se aceptan perros pequeños y medianos, y gatos.</p></details>
-    <details><summary>¿Dónde está?</summary><p>En New City Residencial, Blvd. Manuel M. de León 1301, Zona Río, Tijuana, a minutos de la garita de San Ysidro.</p></details>
+    <details><summary>¿La renta incluye mantenimiento?</summary><p>Sí, el mantenimiento está incluido en los $2,100 USD al mes, con 2 cajones de estacionamiento.</p></details>
+    <details><summary>¿Dónde está?</summary><p>En New City Residencial, Blvd. Gral. M. Márquez de León 1301, Zona Río, Tijuana, a minutos de la garita de San Ysidro.</p></details>
     <details><summary>¿Hay intermediarios?</summary><p>No. El trato es directo con el dueño. WhatsApp +52 663 429 9525.</p></details>
   </div>
 </section>
@@ -270,8 +279,9 @@ footer{padding:40px 0;color:var(--muted);font-size:14px}
     <p class="lead"><strong>$2,100 USD per month</strong> on a 12-month lease, and the <strong>first month free</strong> with a 12-month lease (requirements apply). New City Residencial, minutes from the San Ysidro border crossing.</p>
     <ul>
       <li>140 m² (about 1,500 sq ft), 2 bedrooms, 2 bathrooms, granite kitchen, balcony, 2 parking spaces</li>
-      <li>Indoor and outdoor pools, jacuzzi, gym, 24/7 private security with controlled access, 3 elevators</li>
-      <li>Tennis, basketball and soccer courts, pet area, mini market, laundry, event room</li>
+      <li>Indoor and outdoor pools and jacuzzis, gym, spa, movie theater, 24/7 private security with controlled access, 3 elevators</li>
+      <li>Tennis, basketball and soccer courts, event hall and social rooms, green areas, pet area, barbershop, mini market, dry cleaner, food delivery</li>
+      <li>Maintenance included in the rent</li>
       <li>Small and medium dogs, and cats, are welcome</li>
       <li>Requirements: 12-month lease, $2,100 USD deposit, proof of income, a guarantor (aval) and a $5,000 MXN document review done by New City management (about 5 days)</li>
       <li>For reference, the median 2-bedroom rent in San Diego is about $3,550 USD per month (Zillow, December 7, 2026)</li>
